@@ -50,7 +50,8 @@ if submitted:
     # # This is where the web application communicates with the trained ML model.
     prediction = int(pipeline.predict(raw)[0]) # Send the inputs to the saved pipeline
     survival_index = list(pipeline.classes_).index(1)
-    probability = float(pipeline.predict_proba(raw)[0, survival_index])passenger's survival probability as a float.
+    probability = float(pipeline.predict_proba(raw)[0, survival_index])
+    
     
     
 
